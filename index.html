@@ -1244,7 +1244,7 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
       <!-- Exactly 5 Section Nav Links -->
       <nav class="journal-nav" id="journal-nav" aria-label="Main Documentation Sections">
         <a href="#sec-01"><span class="nav-sec">01</span> Team &amp; Intro</a>
-        <a href="#sec-02"><span class="nav-sec">02</span> Concept &amp; Kinematics</a>
+        <a href="#sec-02"><span class="nav-sec">02</span> How It Works</a>
         <a href="#sec-03"><span class="nav-sec">03</span> 3D CAD &amp; Viewer</a>
         <a href="#sec-04"><span class="nav-sec">04</span> BOM &amp; 3D Printing</a>
         <a href="#sec-05"><span class="nav-sec">05</span> Assembly &amp; Testing</a>
@@ -1310,7 +1310,7 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
 
           <div class="hero-cta-row">
             <a href="#sec-03" class="button btn-primary">Launch 3D Viewer â†“</a>
-            <a href="#sec-02" class="button btn-quiet">Explore Kinematics</a>
+            <a href="#sec-02" class="button btn-quiet">How It Works</a>
             <a href="#sec-05" class="button btn-outline">Watch Video Demo</a>
           </div>
 
@@ -1472,7 +1472,7 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
               <div class="tech-card-head"><span class="label-chip">TECH 01</span><span class="status-pill">VERIFIED</span></div>
               <h3 class="tech-name">SOLIDWORKS CAD</h3>
             </div>
-            <p class="tech-role">Parametric 3D part modeling, kinematics &amp; digital assembly interference verification.</p>
+            <p class="tech-role">Parametric 3D part modeling, parametric 3D modeling and digital assembly verification.</p>
           </article>
           <article class="tech-card">
             <div>
@@ -1493,7 +1493,7 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
               <div class="tech-card-head"><span class="label-chip">TECH 04</span><span class="status-pill">VERIFIED</span></div>
               <h3 class="tech-name">Kinematic Linkage Synthesis</h3>
             </div>
-            <p class="tech-role">GrÃ¼bler mobility criterion (DoF = 1) &amp; Grashof four-bar crank-rocker design.</p>
+            <p class="tech-role">four-bar wing linkage design for synchronized flapping motion.</p>
           </article>
           <article class="tech-card">
             <div>
@@ -1505,7 +1505,7 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
           <article class="tech-card">
             <div>
               <div class="tech-card-head"><span class="label-chip">TECH 06</span><span class="status-pill">VERIFIED</span></div>
-              <h3 class="tech-name">Three.js WebGL</h3>
+              
             </div>
             <p class="tech-role">Interactive real-time 3D mechanism viewer with orbit, explode, and flapping animation.</p>
           </article>
@@ -1520,180 +1520,37 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
       <div class="shell">
         <div class="sec-meta-bar">
           <p class="sec-tag"><small>SEC</small> 02</p>
-          <h2>Design Concept, Working Principle &amp; Kinematics</h2>
+          <h2>Design Concept &amp; Working Principle</h2>
         </div>
 
         <p class="section-lead lede">
           Avian biomimicry requires converting continuous unidirectional rotary motion from an electric motor
           into synchronized reciprocating flapping oscillation of two mirrored wings. Here we evaluate the
-          biomechanical principles, gear reduction kinematics, and Chebyshev-GrÃ¼bler degree-of-freedom constraints.
+          biomechanical principles of bird-inspired flapping, counter-rotating gear reduction, and four-bar wing linkage design.
         </p>
 
-        <!-- Kinematic Power Flow 4-Stage Cards -->
-        <div class="figure-label"><span class="label-chip">FIG. 02.1</span> Kinematic Power Flow &amp; Actuation Sequence</div>
+        <!-- How It Works — 4 Simple Steps -->
+        <div class="figure-label"><span class="label-chip">FIG. 02.1</span> How the Flapping Mechanism Works — Step by Step</div>
         <ol class="kin-steps">
           <li class="kin-step">
-            <div class="kin-step-head">
-              <span class="kin-step-num">01</span>
-              <h3 class="kin-step-title">Drive Input &amp; Central Pinion</h3>
-            </div>
-            <p class="kin-step-body">
-              Continuous rotary power originates from a single-axis DC TT motor (5V, 59 RPM) seated in the rear housing.
-              The motor shaft keys into a central 10-tooth white spur pinion, providing steady angular velocity (\(\omega_{\text{in}}\)).
-            </p>
+            <div class="kin-step-head"><span class="kin-step-num">01</span><h3 class="kin-step-title">Motor Provides Rotation</h3></div>
+            <p class="kin-step-body">A small DC motor (5V, 59 RPM) spins continuously and connects to a central pinion gear that drives the whole mechanism.</p>
           </li>
           <li class="kin-step">
-            <div class="kin-step-head">
-              <span class="kin-step-num">02</span>
-              <h3 class="kin-step-title">Counter-Rotating Twin Spur Gears</h3>
-            </div>
-            <p class="kin-step-body">
-              The central pinion meshes simultaneously with two 30-tooth yellow spur gears. By driving them in opposite
-              directions (\(+\omega\) and \(-\omega\)), the mechanism cancels internal gyroscopic torque and ensures perfect
-              left-right stroke phase symmetry.
-            </p>
+            <div class="kin-step-head"><span class="kin-step-num">02</span><h3 class="kin-step-title">Twin Gears Spin in Opposite Directions</h3></div>
+            <p class="kin-step-body">The pinion meshes with two large yellow spur gears on either side — they spin opposite each other so both wings flap in perfect symmetry.</p>
           </li>
           <li class="kin-step">
-            <div class="kin-step-head">
-              <span class="kin-step-num">03</span>
-              <h3 class="kin-step-title">Eccentric Crank Pins &amp; Pushrods</h3>
-            </div>
-            <p class="kin-step-body">
-              Integrated crank pins located at radius \(r = 10\text{ mm}\) on each gear face translate pure rotation into
-              reciprocating vertical travel. Twin pushrods, fastened via precision <strong>M3 Ã— 6 mm</strong> shoulder screws,
-              transmit push-pull forces upward.
-            </p>
+            <div class="kin-step-head"><span class="kin-step-num">03</span><h3 class="kin-step-title">Pushrods Convert Rotation to Up-Down Motion</h3></div>
+            <p class="kin-step-body">An offset crank pin on each gear pushes a vertical rod up and down with every rotation. These pushrods (fastened with M3 × 6 mm screws) carry the force up to the wings.</p>
           </li>
           <li class="kin-step">
-            <div class="kin-step-head">
-              <span class="kin-step-num">04</span>
-              <h3 class="kin-step-title">Symmetric Wing Rocker Oscillation</h3>
-            </div>
-            <p class="kin-step-body">
-              The pushrods couple to articulated four-bar wing linkages anchored at four chassis pivot bores.
-              The resulting crank-rocker motion sweeps both wings through an angular stroke amplitude of \(\sim 58^\circ\),
-              generating biomimetic upstroke and downstroke cycles.
-            </p>
+            <div class="kin-step-head"><span class="kin-step-num">04</span><h3 class="kin-step-title">Wings Flap Like a Bird</h3></div>
+            <p class="kin-step-body">The pushrods connect to wing linkages anchored to the chassis. As the rods move up and down, both wings sweep through a natural flapping arc — just like a real bird in flight.</p>
           </li>
         </ol>
-
-        <!-- Kinematics & Mechanical Formulas -->
-        <div class="figure-label" style="margin-top:24px;">
-          <span class="label-chip label-chip-gold">EQ. 02.1</span> Kinematic Formulas &amp; Mechanism Mobility Synthesis
-        </div>
-        <div class="formula-grid">
-          <article class="formula-card">
-            <span class="formula-title">GrÃ¼bler's Mobility Criterion (Degrees of Freedom)</span>
-            <div class="formula-equation">F = 3(n - 1) - 2jâ‚ - jâ‚‚ = 1</div>
-            <p class="formula-desc">
-              With \(n = 6\) links (chassis frame, 2 spur gears, 2 pushrods, 2 wing rockers), \(j_1 = 7\) single-DoF revolute
-              pin joints, and \(j_2 = 1\) higher-pair gear mesh, \(F = 3(5) - 2(7) - 1 = 1\). The entire flapping motion is
-              governed by a single motor degree of freedom.
-            </p>
-          </article>
-
-          <article class="formula-card">
-            <span class="formula-title">Grashof Four-Bar Linkage Condition</span>
-            <div class="formula-equation">s + l â‰¤ p + q (Crank-Rocker)</div>
-            <p class="formula-desc">
-              For continuous 360Â° input rotation without toggle locking, the shortest link \(s\) (eccentric crank pin) plus
-              longest link \(l\) must not exceed the sum of intermediate links \(p\) (pushrod) and \(q\) (wing rocker).
-              Satisfied: \(10 + 65 < 50 + 40\) mm.
-            </p>
-          </article>
-
-          <article class="formula-card">
-            <span class="formula-title">Harmonic Flapping Angle &amp; Frequency</span>
-            <div class="formula-equation">Î¸(t) = Î¸â‚€ + Î”Î¸ Â· sin(2Ï€ft)</div>
-            <p class="formula-desc">
-              Each 360Â° revolution of the spur gears produces exactly one complete stroke cycle. At 59 RPM motor speed and a
-              1:1 primary drive stage, flapping frequency \(f \approx 0.98\text{ Hz}\) (59 strokes per minute).
-            </p>
-          </article>
-        </div>
-
-        <!-- Interactive Kinematics Parameter Calculator -->
-        <div class="calc-card">
-          <div class="calc-head">
-            <div>
-              <span class="eyebrow" style="color:var(--blue-ink);">INTERACTIVE KINEMATICS SIMULATOR</span>
-              <h3 class="calc-title">Mechanism Parameter Explorer</h3>
-            </div>
-            <span class="spec-pill">LIVE COMPUTATION</span>
-          </div>
-
-          <div class="calc-grid">
-            <!-- Inputs -->
-            <div class="calc-inputs">
-              <div class="calc-slider-wrap">
-                <div class="calc-slider-label">
-                  <span>Input Motor Speed</span>
-                  <strong id="calc-rpm-val">59 RPM</strong>
-                </div>
-                <input id="calc-rpm" type="range" min="30" max="150" value="59" step="1" />
-              </div>
-
-              <div class="calc-slider-wrap">
-                <div class="calc-slider-label">
-                  <span>Central Pinion Teeth (Zâ‚)</span>
-                  <strong id="calc-pinion-val">10 T</strong>
-                </div>
-                <input id="calc-pinion" type="range" min="8" max="16" value="10" step="1" />
-              </div>
-
-              <div class="calc-slider-wrap">
-                <div class="calc-slider-label">
-                  <span>Spur Gear Teeth (Zâ‚‚)</span>
-                  <strong id="calc-spur-val">30 T</strong>
-                </div>
-                <input id="calc-spur" type="range" min="20" max="45" value="30" step="1" />
-              </div>
-
-              <div class="calc-slider-wrap">
-                <div class="calc-slider-label">
-                  <span>Eccentric Crank Pin Offset</span>
-                  <strong id="calc-crank-val">10 mm</strong>
-                </div>
-                <input id="calc-crank" type="range" min="6" max="18" value="10" step="1" />
-              </div>
-
-              <div class="calc-slider-wrap">
-                <div class="calc-slider-label">
-                  <span>Wing Semi-Span Length</span>
-                  <strong id="calc-wing-val">180 mm</strong>
-                </div>
-                <input id="calc-wing" type="range" min="120" max="250" value="180" step="5" />
-              </div>
-            </div>
-
-            <!-- Live Calculated Outputs -->
-            <div class="calc-outputs">
-              <div class="calc-out-cell">
-                <span class="calc-out-label">Gear Reduction Ratio</span>
-                <span class="calc-out-val" id="out-ratio">3.0:1</span>
-              </div>
-              <div class="calc-out-cell">
-                <span class="calc-out-label">Flapping Frequency</span>
-                <span class="calc-out-val"><span id="out-freq">0.98</span> <span class="calc-out-unit">Hz</span></span>
-              </div>
-              <div class="calc-out-cell">
-                <span class="calc-out-label">Cycle Duration</span>
-                <span class="calc-out-val"><span id="out-period">1017</span> <span class="calc-out-unit">ms</span></span>
-              </div>
-              <div class="calc-out-cell">
-                <span class="calc-out-label">Pushrod Travel Stroke</span>
-                <span class="calc-out-val"><span id="out-stroke">20</span> <span class="calc-out-unit">mm</span></span>
-              </div>
-              <div class="calc-out-cell" style="grid-column:1 / -1;">
-                <span class="calc-out-label">Peak Wingtip Linear Velocity</span>
-                <span class="calc-out-val"><span id="out-speed">0.57</span> <span class="calc-out-unit">m/s</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
-
     <!-- ============================================================
          SECTION 03 â€“ 3D CAD MODELING & INTERACTIVE MECHANISM VIEWER
     ============================================================ -->
@@ -1701,50 +1558,13 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
       <div class="shell">
         <div class="sec-meta-bar">
           <p class="sec-tag"><small>SEC</small> 03</p>
-          <h2>SolidWorks 3D Modeling &amp; Interactive WebGL Viewer</h2>
+          <h2>SolidWorks 3D CAD Modeling</h2>
         </div>
 
         <p class="section-lead lede">
-          Explore the digital twin of the ornithopter mechanism. Orbit, pan, and zoom through the 3D WebGL viewport.
-          Toggle between <strong>Assembled</strong> and <strong>Exploded</strong> modes, adjust the real-time explode slider,
-          or trigger the <strong>Flapping Animation</strong> to observe dynamic wing articulation.
+          All parts were modeled in SolidWorks using real measured dimensions. Explore the annotated CAD assembly views, exploded subsystem diagrams, and part breakdowns below.
         </p>
 
-        <!-- Interactive 3D WebGL Viewer Frame -->
-        <div class="viewer-frame">
-          <div class="viewer-toolbar">
-            <div class="tool-group" role="group" aria-label="Mechanism View Mode">
-              <button type="button" class="tool active" id="btn-assembled">Assembled</button>
-              <button type="button" class="tool" id="btn-exploded">Exploded</button>
-              <button type="button" class="tool" id="btn-flap">â–¶ Animate Flapping</button>
-            </div>
-            <div class="tool-group" role="group" aria-label="Camera Presets">
-              <button type="button" class="tool active" data-cam="iso">ISO</button>
-              <button type="button" class="tool" data-cam="front">FRONT</button>
-              <button type="button" class="tool" data-cam="side">SIDE</button>
-              <button type="button" class="tool" data-cam="top">TOP</button>
-              <button type="button" class="tool" id="btn-wireframe">WIREFRAME</button>
-            </div>
-          </div>
-
-          <!-- WebGL Canvas Container -->
-          <div id="three-canvas-host" style="height:clamp(440px,72vh,780px);background:#0d1117;cursor:grab;display:flex;align-items:center;justify-content:center;" aria-label="Interactive 3D Ornithopter WebGL Model"></div>
-
-          <!-- Viewer Control Footer -->
-          <div class="viewer-footer">
-            <div class="viewer-slider-wrap">
-              <span>FLAP SPEED</span>
-              <input id="speed-range" type="range" min="30" max="250" value="100" />
-              <span id="speed-val">1.0Ã—</span>
-            </div>
-            <div class="viewer-slider-wrap">
-              <span>EXPLODE</span>
-              <input id="explode-range" type="range" min="0" max="100" value="0" />
-              <span id="explode-pct">0%</span>
-            </div>
-            <span style="margin-left:auto;font-size:12px;color:var(--muted);">Orbit: Left-drag Â· Zoom: Scroll Â· Pan: Right-drag</span>
-          </div>
-        </div>
 
         <!-- SolidWorks CAD Annotated Orthographic Grid -->
         <div class="figure-label" style="margin-top:48px;">
@@ -2319,9 +2139,6 @@ code { font-family:var(--mono); font-size:0.88em; background:var(--surface-2); b
     <img id="lightbox-img" src="" alt="Zoomed Technical Illustration" />
   </div>
 
-  <!-- CDN Dependencies: Three.js and OrbitControls -->
-  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 
   <!-- Project Application Scripts -->
   
@@ -2778,539 +2595,6 @@ window.PROJECT_CONFIG = {
 };
 
 
-// --- Embedded 3D WebGL Viewer ---
-/**
- * Interactive 3D Ornithopter Flapping Wing Mechanism Viewer
- * Matches the project's CAD & PLA 3D-printed prototype:
- * - Gold baseplate + S-curved support stand
- * - Rear drive housing + 4-arm black structural chassis + twin-disc spacer plate
- * - Central white pinion driving twin counter-rotating yellow spur gears (M3x6mm crank pins)
- * - Dual vertical white pushrods + parallelogram black/white wing linkages
- * - Slotted white wingtip brackets + gold feathered wing panels
- */
-(function initOrnithopter3D() {
-  const host = document.getElementById("three-canvas-host");
-  if (!host) return;
-
-  const statusEl = document.getElementById("viewer-status");
-  const explodeRange = document.getElementById("explode-range");
-  const explodePct = document.getElementById("explode-pct");
-  const speedRange = document.getElementById("speed-range");
-  const speedVal = document.getElementById("speed-val");
-  const btnAssembled = document.getElementById("btn-assembled");
-  const btnExploded = document.getElementById("btn-exploded");
-  const btnFlap = document.getElementById("btn-flap");
-  const btnWireframe = document.getElementById("btn-wireframe");
-  const camButtons = document.querySelectorAll("[data-cam]");
-
-  // Fallback if Three.js CDN is unreachable
-  if (typeof THREE === "undefined") {
-    host.innerHTML =
-      '<div style="height:100%;display:flex;align-items:center;justify-content:center;color:#94a3b8;font-family:IBM Plex Mono,monospace;padding:24px;text-align:center;">Interactive WebGL 3D Viewer requires Three.js (CDN). Check internet connection and reload.</div>';
-    return;
-  }
-
-  const state = {
-    explodeTarget: 0,
-    explodeCurrent: 0,
-    flapping: true,
-    wireframe: false,
-    speedMultiplier: 1.0,
-    phase: 0,
-  };
-
-  // Scene, Camera, Renderer
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(40, host.clientWidth / host.clientHeight, 0.1, 100);
-  camera.position.set(4.6, 3.3, 7.2);
-
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setSize(host.clientWidth, host.clientHeight);
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.shadowMap.enabled = true;
-  host.appendChild(renderer.domElement);
-
-  const controls =
-    typeof THREE.OrbitControls !== "undefined"
-      ? new THREE.OrbitControls(camera, renderer.domElement)
-      : null;
-  if (controls) {
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.07;
-    controls.target.set(0, 2.25, 0);
-  }
-
-  // Lighting & Grid Floor
-  const hemi = new THREE.HemisphereLight(0xf8fafc, 0x1e293b, 0.95);
-  scene.add(hemi);
-
-  const dirLight = new THREE.DirectionalLight(0xffffff, 1.2);
-  dirLight.position.set(5, 9, 7);
-  dirLight.castShadow = true;
-  scene.add(dirLight);
-
-  const fillLight = new THREE.DirectionalLight(0xfef3c7, 0.45);
-  fillLight.position.set(-5, 4, 4);
-  scene.add(fillLight);
-
-  const rimLight = new THREE.DirectionalLight(0x38bdf8, 0.35);
-  rimLight.position.set(-4, 3, -6);
-  scene.add(rimLight);
-
-  const grid = new THREE.GridHelper(12, 24, 0x334155, 0x1e293b);
-  grid.position.y = -0.02;
-  scene.add(grid);
-
-  // Materials matching the actual PLA colors in the project renders
-  const materials = [];
-  function makeMat(color, metalness = 0.15, roughness = 0.45, opacity = 1) {
-    const mat = new THREE.MeshStandardMaterial({
-      color,
-      metalness,
-      roughness,
-      transparent: opacity < 1,
-      opacity,
-      side: THREE.DoubleSide,
-    });
-    materials.push(mat);
-    return mat;
-  }
-
-  const matGold = makeMat(0xd49b24, 0.32, 0.38);
-  const matFeather = makeMat(0xc89226, 0.25, 0.44, 0.94);
-  const matYellowGear = makeMat(0xf5b301, 0.18, 0.38);
-  const matWhitePLA = makeMat(0xf1f5f9, 0.08, 0.42);
-  const matGreyPLA = makeMat(0x94a3b8, 0.15, 0.48);
-  const matBlackPLA = makeMat(0x111827, 0.15, 0.52);
-  const matFastener = makeMat(0xcbd5e1, 0.75, 0.28);
-
-  const root = new THREE.Group();
-  scene.add(root);
-
-  // Helper to orient a segment/box along a 3D vector
-  function orientSegment(mesh, startVec, endVec) {
-    const dir = new THREE.Vector3().subVectors(endVec, startVec);
-    const len = Math.max(dir.length(), 0.001);
-    mesh.position.copy(startVec).addScaledVector(dir, 0.5);
-    mesh.scale.set(1, len, 1);
-    mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
-  }
-
-  // ---------------------------------------------------------------------------
-  // 1. Gold Baseplate & S-Curved Support Stand
-  // ---------------------------------------------------------------------------
-  const basePlateGroup = new THREE.Group();
-
-  // Central boss on baseplate
-  const baseBoss = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.22, 0.32), matGold);
-  baseBoss.position.set(0, 0.15, -0.35);
-  basePlateGroup.add(baseBoss);
-
-  // Ornate radiating baseplate arms (matching cad-full-assembly.jpg)
-  const baseDisc = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.46, 0.09, 24), matGold);
-  baseDisc.position.set(0, 0.045, -0.35);
-  basePlateGroup.add(baseDisc);
-
-  const armSpecs = [
-    { x: 0, z: 0.45, len: 1.55, w: 0.24, rot: 0 },
-    { x: -0.78, z: 0.02, len: 1.45, w: 0.2, rot: -1.1 },
-    { x: 0.78, z: 0.02, len: 1.45, w: 0.2, rot: 1.1 },
-    { x: -0.58, z: -0.68, len: 1.15, w: 0.18, rot: 0.85 },
-    { x: 0.58, z: -0.68, len: 1.15, w: 0.18, rot: -0.85 },
-    { x: -0.25, z: 0.55, len: 0.95, w: 0.14, rot: -0.38 },
-    { x: 0.25, z: 0.55, len: 0.95, w: 0.14, rot: 0.38 },
-  ];
-  armSpecs.forEach((a) => {
-    const bar = new THREE.Mesh(new THREE.BoxGeometry(a.w, 0.08, a.len), matGold);
-    bar.position.set(a.x, 0.04, a.z);
-    bar.rotation.y = a.rot;
-    basePlateGroup.add(bar);
-  });
-  root.add(basePlateGroup);
-
-  // S-Curved Support Column (from baseplate boss up to rear housing)
-  const standGroup = new THREE.Group();
-  const standCurve = new THREE.CatmullRomCurve3([
-    new THREE.Vector3(0, 0.22, -0.35),
-    new THREE.Vector3(0, 0.78, -0.18),
-    new THREE.Vector3(0, 1.38, -0.58),
-    new THREE.Vector3(0, 1.98, -0.45),
-    new THREE.Vector3(0, 2.25, -0.45),
-  ]);
-  const standGeo = new THREE.TubeGeometry(standCurve, 32, 0.11, 12, false);
-  const standMesh = new THREE.Mesh(standGeo, matWhitePLA);
-  standMesh.scale.set(1.25, 1, 0.85);
-  standGroup.add(standMesh);
-  root.add(standGroup);
-
-  // ---------------------------------------------------------------------------
-  // 2. Rear Drive Housing, Black 4-Arm Chassis & Twin-Disc Spacer Plate
-  // ---------------------------------------------------------------------------
-  const rearHousingGroup = new THREE.Group();
-  const rearBox = new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.86, 0.42), matGreyPLA);
-  rearBox.position.set(0, 2.38, -0.42);
-  rearHousingGroup.add(rearBox);
-  root.add(rearHousingGroup);
-
-  const chassisGroup = new THREE.Group();
-  // Main black chassis body
-  const chassisBody = new THREE.Mesh(new THREE.BoxGeometry(0.86, 1.18, 0.28), matBlackPLA);
-  chassisBody.position.set(0, 2.25, -0.02);
-  chassisGroup.add(chassisBody);
-
-  // 4 outward arms (2 upper wing pivots, 2 lower guide ears, matching cad-exploded-gears.jpg)
-  [-1, 1].forEach((side) => {
-    const upperArm = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.95, 0.09), matBlackPLA);
-    upperArm.position.set(side * 0.56, 2.86, 0.06);
-    upperArm.rotation.z = -side * 0.78;
-    chassisGroup.add(upperArm);
-
-    const lowerEar = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.48, 0.09), matBlackPLA);
-    lowerEar.position.set(side * 0.48, 1.92, 0.06);
-    lowerEar.rotation.z = side * 0.95;
-    chassisGroup.add(lowerEar);
-
-    // Shoulder pivot pin on black chassis
-    const pivotPin = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.24, 12), matFastener);
-    pivotPin.rotation.x = Math.PI / 2;
-    pivotPin.position.set(side * 0.24, 2.52, 0.14);
-    chassisGroup.add(pivotPin);
-  });
-  root.add(chassisGroup);
-
-  // Twin-disc grey spacer plate (matching cad-exploded-gears.jpg)
-  const spacerGroup = new THREE.Group();
-  [-1, 1].forEach((side) => {
-    const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 0.04, 24), matGreyPLA);
-    disc.rotation.x = Math.PI / 2;
-    disc.position.set(side * 0.44, 1.84, 0.16);
-    spacerGroup.add(disc);
-
-    const boss = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.1, 16), matBlackPLA);
-    boss.rotation.x = Math.PI / 2;
-    boss.position.set(side * 0.44, 1.84, 0.18);
-    spacerGroup.add(boss);
-  });
-  const spacerBridge = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.18, 0.04), matGreyPLA);
-  spacerBridge.position.set(0, 1.84, 0.16);
-  spacerGroup.add(spacerBridge);
-  root.add(spacerGroup);
-
-  // ---------------------------------------------------------------------------
-  // 3. Gear Transmission: Central White Pinion + Twin Yellow Spur Gears
-  // ---------------------------------------------------------------------------
-  const gearGroup = new THREE.Group();
-
-  function createSpurGear(radius, thickness, teeth, mat, hubMat) {
-    const g = new THREE.Group();
-    const disc = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, thickness, 32), mat);
-    disc.rotation.x = Math.PI / 2;
-    g.add(disc);
-
-    const toothW = (2 * Math.PI * radius) / (teeth * 2.15);
-    const toothH = radius * 0.22;
-    const toothGeo = new THREE.BoxGeometry(toothH, toothW, thickness * 0.94);
-    for (let i = 0; i < teeth; i++) {
-      const a = (i / teeth) * Math.PI * 2;
-      const t = new THREE.Mesh(toothGeo, mat);
-      t.position.set(Math.cos(a) * (radius + toothH * 0.35), Math.sin(a) * (radius + toothH * 0.35), 0);
-      t.rotation.z = a;
-      g.add(t);
-    }
-
-    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, thickness + 0.06, 16), hubMat);
-    hub.rotation.x = Math.PI / 2;
-    g.add(hub);
-    return g;
-  }
-
-  // Twin meshed yellow spur gears (left & right)
-  const leftSpur = createSpurGear(0.41, 0.09, 22, matYellowGear, matBlackPLA);
-  leftSpur.position.set(-0.44, 1.84, 0.25);
-  gearGroup.add(leftSpur);
-
-  const rightSpur = createSpurGear(0.41, 0.09, 22, matYellowGear, matBlackPLA);
-  rightSpur.position.set(0.44, 1.84, 0.25);
-  gearGroup.add(rightSpur);
-
-  // Eccentric crank pins + M3 x 6mm fasteners on each spur gear
-  const crankPinRadius = 0.28;
-  function addCrankPin(gearMesh) {
-    const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.16, 14), matFastener);
-    pin.rotation.x = Math.PI / 2;
-    pin.position.set(0, -crankPinRadius, 0.08);
-    gearMesh.add(pin);
-    return pin;
-  }
-  addCrankPin(leftSpur);
-  addCrankPin(rightSpur);
-
-  // Central white pinion gear positioned above the twin spur gears
-  const whitePinion = createSpurGear(0.22, 0.09, 13, matWhitePLA, matBlackPLA);
-  whitePinion.position.set(0, 2.34, 0.25);
-  gearGroup.add(whitePinion);
-
-  root.add(gearGroup);
-
-  // ---------------------------------------------------------------------------
-  // 4. Dual Vertical White Pushrods & Parallelogram Wing Linkages + Wings
-  // ---------------------------------------------------------------------------
-  const pushrodGroup = new THREE.Group();
-  function makeLinkBar(width, depth, mat) {
-    const g = new THREE.Group();
-    const bar = new THREE.Mesh(new THREE.BoxGeometry(width, 1, depth), mat);
-    g.add(bar);
-    return g;
-  }
-  const leftPushrod = makeLinkBar(0.085, 0.05, matWhitePLA);
-  const rightPushrod = makeLinkBar(0.085, 0.05, matWhitePLA);
-  pushrodGroup.add(leftPushrod, rightPushrod);
-  root.add(pushrodGroup);
-
-  const wingsRoot = new THREE.Group();
-  root.add(wingsRoot);
-
-  function createWingAssembly(side) {
-    const group = new THREE.Group();
-
-    // Main lower black wing arm (shoulder -> wrist)
-    const blackArm = makeLinkBar(0.08, 0.06, matBlackPLA);
-    group.add(blackArm);
-
-    // Parallel upper white linkage arm (pushrod top -> wingtip upper pin)
-    const whiteArm = makeLinkBar(0.075, 0.055, matWhitePLA);
-    group.add(whiteArm);
-
-    // Short inner rocker link connecting pushrod top to shoulder arm
-    const rockerLink = makeLinkBar(0.07, 0.045, matWhitePLA);
-    group.add(rockerLink);
-
-    // Slotted white wingtip bracket (triangular/trapezoidal tip, matching cad-front-linkage.jpg)
-    const tipGroup = new THREE.Group();
-    const tipShape = new THREE.Shape();
-    tipShape.moveTo(0, -0.06);
-    tipShape.lineTo(0, 0.22);
-    tipShape.lineTo(side * 1.15, 0.14);
-    tipShape.lineTo(side * 0.34, -0.08);
-    tipShape.closePath();
-
-    const tipGeo = new THREE.ExtrudeGeometry(tipShape, {
-      depth: 0.04,
-      bevelEnabled: false,
-    });
-    const tipMesh = new THREE.Mesh(tipGeo, matWhitePLA);
-    tipMesh.position.z = -0.02;
-    tipGroup.add(tipMesh);
-
-    // Subtle yellow stripe/slot accent on wingtip
-    const slotAccent = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.025, 0.046), matYellowGear);
-    slotAccent.position.set(side * 0.48, 0.14, 0);
-    tipGroup.add(slotAccent);
-
-    group.add(tipGroup);
-
-    // Gold feathered wing panel attached along the wing spar (matching cad-full-assembly.jpg)
-    const featherGroup = new THREE.Group();
-    const featherShape = new THREE.Shape();
-    featherShape.moveTo(0, 0);
-    featherShape.lineTo(side * 1.65, 0);
-    featherShape.lineTo(side * 1.38, -0.58);
-    featherShape.lineTo(side * 0.22, -0.34);
-    featherShape.closePath();
-
-    const featherMesh = new THREE.Mesh(new THREE.ShapeGeometry(featherShape), matFeather);
-    featherMesh.position.z = -0.02;
-    featherGroup.add(featherMesh);
-
-    // Feather rib lines
-    for (let i = 1; i <= 5; i++) {
-      const rib = new THREE.Mesh(new THREE.BoxGeometry(0.015, 0.42, 0.015), matGold);
-      rib.position.set(side * (0.28 + i * 0.22), -0.21, 0);
-      rib.rotation.z = side * 0.28;
-      featherGroup.add(rib);
-    }
-    group.add(featherGroup);
-
-    wingsRoot.add(group);
-    return { group, blackArm, whiteArm, rockerLink, tipGroup, featherGroup, side };
-  }
-
-  const leftWing = createWingAssembly(-1);
-  const rightWing = createWingAssembly(1);
-
-  // ---------------------------------------------------------------------------
-  // UI Controls & Presets
-  // ---------------------------------------------------------------------------
-  function updateStatusHUD() {
-    if (!statusEl) return;
-    const modeLabel = state.explodeTarget > 0.5 ? "EXPLODED" : "ASSEMBLED";
-    const flapLabel = state.flapping ? "ACTIVE" : "PAUSED";
-    statusEl.textContent = `MODE: ${modeLabel} // FLAP: ${flapLabel}`;
-  }
-
-  function setExplode(pct) {
-    state.explodeTarget = pct / 100;
-    if (explodeRange) explodeRange.value = String(pct);
-    if (explodePct) explodePct.textContent = `${pct}%`;
-    if (btnAssembled && btnExploded) {
-      btnAssembled.classList.toggle("active", pct < 50);
-      btnExploded.classList.toggle("active", pct >= 50);
-    }
-    updateStatusHUD();
-  }
-
-  btnAssembled?.addEventListener("click", () => setExplode(0));
-  btnExploded?.addEventListener("click", () => setExplode(100));
-  explodeRange?.addEventListener("input", (e) => setExplode(Number(e.target.value)));
-  speedRange?.addEventListener("input", (e) => {
-    const val = Number(e.target.value) / 100;
-    state.speedMultiplier = val;
-    if (speedVal) speedVal.textContent = `${val.toFixed(1)}Ã—`;
-  });
-
-  btnFlap?.addEventListener("click", () => {
-    state.flapping = !state.flapping;
-    btnFlap.classList.toggle("active", state.flapping);
-    updateStatusHUD();
-  });
-
-  btnWireframe?.addEventListener("click", () => {
-    state.wireframe = !state.wireframe;
-    btnWireframe.classList.toggle("active", state.wireframe);
-    materials.forEach((m) => {
-      m.wireframe = state.wireframe;
-    });
-  });
-
-  camButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const preset = btn.getAttribute("data-cam");
-      if (preset === "iso") camera.position.set(4.6, 3.3, 7.2);
-      if (preset === "front") camera.position.set(0, 2.4, 7.6);
-      if (preset === "side") camera.position.set(7.6, 2.3, 0);
-      if (preset === "top") camera.position.set(0, 8.2, 0.5);
-      if (controls) controls.target.set(0, 2.25, 0);
-      camButtons.forEach((b) => b.classList.toggle("active", b === btn));
-    });
-  });
-
-  window.addEventListener("resize", () => {
-    if (!host.clientWidth || !host.clientHeight) return;
-    camera.aspect = host.clientWidth / host.clientHeight;
-    camera.updateProjectionMatrix();
-    renderer.setSize(host.clientWidth, host.clientHeight);
-  });
-
-  // ---------------------------------------------------------------------------
-  // Animation Loop (Exploded View + Exact Twin-Gear Parallelogram Kinematics)
-  // ---------------------------------------------------------------------------
-  let lastTime = performance.now();
-  function animate(now) {
-    requestAnimationFrame(animate);
-    const dt = Math.min((now - lastTime) / 1000, 0.05);
-    lastTime = now;
-
-    // Smooth explode interpolation (matches cad-exploded-gears & cad-exploded-side)
-    state.explodeCurrent += (state.explodeTarget - state.explodeCurrent) * 0.1;
-    const e = state.explodeCurrent;
-
-    basePlateGroup.position.set(0, -e * 0.55, 0);
-    standGroup.position.set(0, -e * 0.18, -e * 0.25);
-    rearHousingGroup.position.set(0, 0, -e * 0.85);
-    chassisGroup.position.set(0, 0, 0);
-    spacerGroup.position.set(0, 0, e * 0.52);
-    gearGroup.position.set(0, 0, e * 1.15);
-    pushrodGroup.position.set(0, 0, e * 1.48);
-    leftWing.group.position.set(-e * 0.95, e * 0.42, 0);
-    rightWing.group.position.set(e * 0.95, e * 0.42, 0);
-
-    // Flapping phase
-    if (state.flapping) {
-      state.phase += dt * 3.1 * state.speedMultiplier;
-    }
-
-    // Counter-rotating twin yellow spur gears + central white pinion
-    leftSpur.rotation.z = state.phase;
-    rightSpur.rotation.z = -state.phase;
-    whitePinion.rotation.z = state.phase * (22 / 13);
-
-    // Wing sweep angle driven smoothly by crank height (0.48 rad downstroke -> 1.16 rad upstroke)
-    const wingAngle = 0.82 - 0.34 * Math.cos(state.phase);
-    const armLen = 1.72;
-
-    [
-      { wing: leftWing, gear: leftSpur, rod: leftPushrod },
-      { wing: rightWing, gear: rightSpur, rod: rightPushrod },
-    ].forEach(({ wing, gear, rod }) => {
-      const s = wing.side;
-
-      // 1. Exact crank pin position inside root (matching Z rotation of (0, -crankPinRadius))
-      const gPos = gear.position;
-      const pinLocal = new THREE.Vector3(
-        -s * crankPinRadius * Math.sin(state.phase),
-        -crankPinRadius * Math.cos(state.phase),
-        0.08
-      );
-      const crankPos = new THREE.Vector3(
-        gPos.x + pinLocal.x,
-        gPos.y + pinLocal.y,
-        gPos.z + pinLocal.z + e * 1.15
-      );
-
-      // 2. Wing arm & linkage joints in wing.group local space
-      const wxOff = wing.group.position.x;
-      const wyOff = wing.group.position.y;
-
-      const shoulder = new THREE.Vector3(s * 0.24, 2.52, 0.16);
-      const wristBlack = new THREE.Vector3(
-        shoulder.x + s * armLen * Math.cos(wingAngle),
-        shoulder.y + armLen * Math.sin(wingAngle),
-        0.16
-      );
-      orientSegment(wing.blackArm, shoulder, wristBlack);
-
-      // 3. Rocker input pin (J1) coupled to arm angle and driven by vertical pushrod
-      const pushrodTopLocal = new THREE.Vector3(
-        s * 0.44,
-        2.74 - 0.26 * Math.cos(state.phase),
-        0.26
-      );
-      const wristWhite = new THREE.Vector3(
-        wristBlack.x,
-        wristBlack.y + 0.18,
-        0.24
-      );
-      orientSegment(wing.whiteArm, pushrodTopLocal, wristWhite);
-      orientSegment(wing.rockerLink, shoulder, pushrodTopLocal);
-
-      // 4. Vertical white pushrod connecting crank pin to pushrodTop (keeps parallel in exploded view)
-      const rodStart = new THREE.Vector3(crankPos.x, crankPos.y, crankPos.z - e * 1.48);
-      const rodEndZ = pushrodTopLocal.z + (crankPos.z - pushrodTopLocal.z) * e - e * 1.48;
-      const rodEnd = new THREE.Vector3(
-        pushrodTopLocal.x + wxOff,
-        pushrodTopLocal.y + wyOff,
-        rodEndZ
-      );
-      orientSegment(rod, rodStart, rodEnd);
-
-      // 5. Slotted white wingtip bracket (stays level via parallelogram linkage!)
-      wing.tipGroup.position.set(wristBlack.x, wristBlack.y, 0.20);
-      wing.tipGroup.rotation.z = 0;
-
-      // 6. Gold feathered wing membrane tracking the wing spar
-      wing.featherGroup.position.set(shoulder.x, shoulder.y + 0.04, 0.12);
-      wing.featherGroup.rotation.z = s * wingAngle;
-    });
-
-    if (controls) controls.update();
-    renderer.render(scene, camera);
-  }
-
-  btnFlap?.classList.add("active");
-  updateStatusHUD();
-  requestAnimationFrame(animate);
-})();
-
 
 // --- Embedded Application Logic ---
 /**
@@ -3463,56 +2747,6 @@ window.PROJECT_CONFIG = {
   /* ==========================================================================
      2. SEC 02 â€” INTERACTIVE KINEMATICS CALCULATOR
      ========================================================================== */
-  const calcRpm = document.getElementById("calc-rpm");
-  const calcRpmVal = document.getElementById("calc-rpm-val");
-  const calcPinion = document.getElementById("calc-pinion");
-  const calcPinionVal = document.getElementById("calc-pinion-val");
-  const calcSpur = document.getElementById("calc-spur");
-  const calcSpurVal = document.getElementById("calc-spur-val");
-  const calcCrank = document.getElementById("calc-crank");
-  const calcCrankVal = document.getElementById("calc-crank-val");
-  const calcWing = document.getElementById("calc-wing");
-  const calcWingVal = document.getElementById("calc-wing-val");
-
-  const outRatio = document.getElementById("out-ratio");
-  const outFreq = document.getElementById("out-freq");
-  const outPeriod = document.getElementById("out-period");
-  const outStroke = document.getElementById("out-stroke");
-  const outSpeed = document.getElementById("out-speed");
-
-  function updateKinematics() {
-    const rpm = parseFloat(calcRpm?.value || 59);
-    const zPinion = parseInt(calcPinion?.value || 10, 10);
-    const zSpur = parseInt(calcSpur?.value || 30, 10);
-    const rCrank = parseFloat(calcCrank?.value || 10);
-    const lWing = parseFloat(calcWing?.value || 180);
-
-    if (calcRpmVal) calcRpmVal.textContent = `${rpm} RPM`;
-    if (calcPinionVal) calcPinionVal.textContent = `${zPinion} T`;
-    if (calcSpurVal) calcSpurVal.textContent = `${zSpur} T`;
-    if (calcCrankVal) calcCrankVal.textContent = `${rCrank} mm`;
-    if (calcWingVal) calcWingVal.textContent = `${lWing} mm`;
-
-    const ratio = zSpur / zPinion;
-    const gearRpm = rpm / ratio;
-    const freqHz = gearRpm / 60;
-    const periodMs = freqHz > 0 ? (1 / freqHz) * 1000 : 0;
-    const strokeMm = 2 * rCrank;
-    // Tip velocity estimate: v_tip = omega * r_crank * (wing_len / pushrod_len ~65mm)
-    const omega = (gearRpm * 2 * Math.PI) / 60;
-    const tipSpeedMps = (omega * (rCrank / 1000) * (lWing / 65));
-
-    if (outRatio) outRatio.textContent = `${ratio.toFixed(1)}:1`;
-    if (outFreq) outFreq.textContent = `${freqHz.toFixed(2)}`;
-    if (outPeriod) outPeriod.textContent = `${Math.round(periodMs)}`;
-    if (outStroke) outStroke.textContent = `${strokeMm.toFixed(0)}`;
-    if (outSpeed) outSpeed.textContent = `${tipSpeedMps.toFixed(2)}`;
-  }
-
-  [calcRpm, calcPinion, calcSpur, calcCrank, calcWing].forEach((input) => {
-    input?.addEventListener("input", updateKinematics);
-  });
-  updateKinematics();
 
   /* ==========================================================================
      3. SEC 04 â€” BILL OF MATERIALS (BOM) & PRINT PLATES RENDERING
@@ -3757,3 +2991,9 @@ window.PROJECT_CONFIG = {
 </script>
 </body>
 </html>
+
+
+
+
+
+
